@@ -33,7 +33,7 @@ print(decision.action, decision.text)
 
 Errors include `ModerationError` (with codes `invalid_rule`, `too_many_rules`, `input_too_large`, `classifier_failed`) and `BlockedOutputError`.
 
-## Why not <best-known alternative>
+## Why not an existing alternative?
 
 Existing guardrails frameworks often introduce large dependency trees or are designed for monolithic application rather than low-latency stream processing. `output-moderation-hooks` provides a lightweight, dependency-free utility with deterministic precedence logic and native streaming support via a holdback window.
 
